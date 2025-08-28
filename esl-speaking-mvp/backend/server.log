@@ -1,0 +1,30 @@
+INFO:     Will watch for changes in these directories: ['/Users/aminamouhadi/talk-to-me/esl-speaking-mvp/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [46744] using WatchFiles
+INFO:     Started server process [46823]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+CONFIG DEBUG: STORAGE_DIR = /Users/aminamouhadi/talk-to-me/esl-speaking-mvp/storage
+CONFIG DEBUG: DATABASE_URL = sqlite:////Users/aminamouhadi/talk-to-me/esl-speaking-mvp/esl_speaking.db
+CONFIG DEBUG: Current working directory = /Users/aminamouhadi/talk-to-me/esl-speaking-mvp/backend
+CONFIG DEBUG: Created storage path = /Users/aminamouhadi/talk-to-me/esl-speaking-mvp/storage
+CONFIG DEBUG: Audio subdirectory = /Users/aminamouhadi/talk-to-me/esl-speaking-mvp/storage/audio
+Loaded OpenAI Whisper base model
+Database initialized and seeded successfully
+INFO:     127.0.0.1:50584 - "GET /health/detailed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50616 - "GET /health/detailed HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'core/config.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [46823]
+INFO:     Started server process [47654]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [47654]
+Loaded OpenAI Whisper base model
+Database initialized and seeded successfully
+INFO:     Stopping reloader process [46744]
